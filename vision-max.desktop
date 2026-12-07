@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Pantalla Vision Max
+Comment=Seleccionar un tema para la pantalla Thermalright Vision Max
+Exec=sudo /usr/bin/trvisionmaxd --pick
+Icon=video-display
+Terminal=true
+Categories=Settings;HardwareSettings;

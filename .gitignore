@@ -1,0 +1,12 @@
+# Compiled output
+/controlador/trvisionmaxd
+/controlador/test_frame
+/controlador/*.deb
+/controlador/*.buildinfo
+/controlador/*.changes
+
+# Local editor and OS files
+.DS_Store
+*~
+*.swp
+*.swo
